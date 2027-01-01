@@ -11,7 +11,7 @@
 # per-Dockerfile ignore file first; the scanner builds with DOCKER_BUILDKIT=1).
 #
 # Pinned by digest like the root Dockerfile; .github/dependabot.yml refreshes it.
-FROM node:22-bookworm@sha256:69a5713e7f4997e96d579aafd78734810e0dac0dd5ee4621d72c27a2891a4088
+FROM node:22-bookworm@sha256:9e8b1147e80ab337b0f2f41bfac690fea276ca07260da6131096cee403152d63
 
 # openssh-server and dropbear stand in for the docker-compose test servers,
 # which cannot run inside the scan. busybox gives one user an `ash` login
